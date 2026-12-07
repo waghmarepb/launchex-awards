@@ -1,0 +1,6 @@
+{
+  "name": "Launchex Awards",
+  "description": "Prize for ventures. Bridging visions with reality, helping ventures soar up to the stars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

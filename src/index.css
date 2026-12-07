@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+html,
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #ffffff;
+}
+
+.font-firs {
+  font-family: 'TT Firs Neue', 'Inter', system-ui, sans-serif;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Chamfered polygon shapes */
+.clip-cta {
+  clip-path: polygon(
+    10px 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    0 100%,
+    0 10px
+  );
+}
+
+.clip-arrow-box {
+  clip-path: polygon(
+    8px 0,
+    100% 0,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    0 100%,
+    0 8px
+  );
+}
+
+.clip-stat-1 {
+  clip-path: polygon(
+    64px 0,
+    calc(100% - 14px) 0,
+    calc(100% - 4px) 4px,
+    100% 14px,
+    100% calc(100% - 14px),
+    calc(100% - 4px) calc(100% - 4px),
+    calc(100% - 14px) 100%,
+    14px 100%,
+    4px calc(100% - 4px),
+    0 calc(100% - 14px),
+    0 64px
+  );
+}
+
+.clip-stat-2 {
+  clip-path: polygon(
+    0 14px,
+    4px 4px,
+    14px 0,
+    calc(100% - 64px) 0,
+    100% 64px,
+    100% calc(100% - 14px),
+    calc(100% - 4px) calc(100% - 4px),
+    calc(100% - 14px) 100%,
+    64px 100%,
+    0 calc(100% - 64px)
+  );
+}
+
+.clip-stat-3 {
+  clip-path: polygon(
+    0 14px,
+    4px 4px,
+    14px 0,
+    calc(100% - 64px) 0,
+    100% 64px,
+    100% calc(100% - 64px),
+    calc(100% - 64px) 100%,
+    14px 100%,
+    4px calc(100% - 4px),
+    0 calc(100% - 14px)
+  );
+}
+
+.clip-modal {
+  clip-path: polygon(
+    24px 0,
+    100% 0,
+    100% calc(100% - 24px),
+    calc(100% - 24px) 100%,
+    0 100%,
+    0 24px
+  );
+}
+
+/* Stat card images & blend */
+.stat-bg-1 {
+  background-color: #d8e5ec;
+  background-image: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260514_154203_6c6f94dc-a07e-4ba5-8688-106f01ccd2c8.png&w=1280&q=85');
+  mix-blend-mode: plus-darker;
+}
+
+.stat-bg-2 {
+  background-color: #d8e5ec;
+  background-image: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260514_154151_45c62c60-3bcc-4f21-8f9d-03722ebb5df8.png&w=1280&q=85');
+  mix-blend-mode: plus-darker;
+}
+
+.stat-bg-3 {
+  background-color: #d8e5ec;
+  background-image: url('https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260514_152238_24ec8db4-d728-4739-bb30-e985533e9637.png&w=1280&q=85');
+  mix-blend-mode: plus-darker;
+}
+
+/* Gradient text for stat values */
+.stat-gradient-text {
+  background: linear-gradient(294deg, #185b7b 20%, #4bbdf0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Section bottom fade gradient */
+.section-bottom-fade {
+  background: linear-gradient(
+    to bottom,
+    rgba(240, 245, 247, 0) 0%,
+    rgba(240, 245, 247, 0.7) 60%,
+    #f0f5f7 100%
+  );
+}
+
+/* Persistent top nav inverted rounded corners */
+.nav-corner-left {
+  -webkit-mask-image: radial-gradient(circle at 0 100%, transparent 24px, black 25px);
+  mask-image: radial-gradient(circle at 0 100%, transparent 24px, black 25px);
+}
+
+.nav-corner-right {
+  -webkit-mask-image: radial-gradient(circle at 100% 100%, transparent 24px, black 25px);
+  mask-image: radial-gradient(circle at 100% 100%, transparent 24px, black 25px);
+}
